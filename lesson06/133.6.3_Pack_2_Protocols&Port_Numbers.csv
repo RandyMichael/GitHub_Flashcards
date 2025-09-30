@@ -1,0 +1,22 @@
+question,choice_a,choice_b,choice_c,choice_d,correct,explain_correct,explain_a,explain_b,explain_c,explain_d,concepts
+Which port does HTTP use by default?,80,443,25,110,A,HTTP uses TCP port 80 for web traffic.,HTTP uses TCP port 80 for web traffic.,443 is HTTPS.,25 is SMTP.,110 is POP3.,HTTP; Ports
+Which port does HTTPS use by default?,443,80,25,110,A,HTTPS uses TCP port 443 for secure web traffic.,HTTPS uses TCP port 443 for secure web traffic.,80 is HTTP.,25 is SMTP.,110 is POP3.,HTTPS; Ports
+Which port is used by FTP control commands?,21,20,22,25,A,FTP control uses TCP port 21.,FTP control uses TCP port 21.,20 is FTP data.,22 is SSH.,25 is SMTP.,FTP; Control; Ports
+Which port is used by FTP data transfer?,20,21,22,25,A,FTP data channel uses TCP port 20.,FTP data channel uses TCP port 20.,21 is FTP control.,22 is SSH.,25 is SMTP.,FTP; Data; Ports
+Which port is used by SSH for secure remote access?,22,23,21,3389,A,SSH uses TCP port 22.,SSH uses TCP port 22.,23 is Telnet.,21 is FTP control.,3389 is RDP.,SSH; Ports
+Which port is used by Telnet?,23,22,21,25,A,Telnet uses TCP port 23.,Telnet uses TCP port 23.,22 is SSH.,21 is FTP control.,25 is SMTP.,Telnet; Ports
+Which port is used by SMTP to send email?,25,110,143,443,A,SMTP uses TCP port 25 for sending email.,SMTP uses TCP port 25 for sending email.,110 is POP3.,143 is IMAP.,443 is HTTPS.,SMTP; Email; Ports
+Which port is used by DNS queries?,53,25,80,110,A,DNS uses UDP/TCP port 53.,DNS uses UDP/TCP port 53.,25 is SMTP.,80 is HTTP.,110 is POP3.,DNS; Ports
+Which ports are used by DHCP?,67 and 68,53 and 54,80 and 443,110 and 143,A,DHCP uses UDP 67 (server) and 68 (client).,DHCP uses UDP 67 (server) and 68 (client).,53 is DNS.,80/443 are HTTP/HTTPS.,110/143 are email retrieval.,DHCP; Ports
+Which port is used by POP3 to retrieve email?,110,25,143,53,A,POP3 uses TCP port 110.,POP3 uses TCP port 110.,25 is SMTP.,143 is IMAP.,53 is DNS.,POP3; Email; Ports
+Which port is used by IMAP for email retrieval?,143,110,25,389,A,IMAP uses TCP port 143.,IMAP uses TCP port 143.,110 is POP3.,25 is SMTP.,389 is LDAP.,IMAP; Email; Ports
+Which ports are commonly used by NetBIOS services?,137-139,445,53,143,A,NetBIOS uses ports 137–139.,NetBIOS uses ports 137–139.,445 is SMB.,53 is DNS.,143 is IMAP.,NetBIOS; Ports
+Which port is used by SMB/CIFS file sharing?,445,137,53,3389,A,SMB uses TCP port 445.,SMB uses TCP port 445.,137 is NetBIOS.,53 is DNS.,3389 is RDP.,SMB; File sharing; Ports
+Which port is used by LDAP directory services?,389,636,161,143,A,LDAP uses TCP/UDP port 389.,LDAP uses TCP/UDP port 389.,636 is LDAPS.,161 is SNMP.,143 is IMAP.,LDAP; Ports
+Which port is used by LDAPS for secure directory services?,636,389,443,110,A,LDAPS uses TCP port 636.,LDAPS uses TCP port 636.,389 is LDAP.,443 is HTTPS.,110 is POP3.,LDAPS; Ports
+Which port is used by SNMP agents to listen for queries?,161,162,389,443,A,SNMP agents listen on UDP port 161.,SNMP agents listen on UDP port 161.,162 is SNMP traps.,389 is LDAP.,443 is HTTPS.,SNMP; Ports
+Which port is used by SNMP managers to receive traps?,162,161,389,443,A,SNMP traps are sent to UDP port 162.,SNMP traps are sent to UDP port 162.,161 is queries.,389 is LDAP.,443 is HTTPS.,SNMP; Traps; Ports
+Which port is used by RDP (Remote Desktop)?,3389,22,23,445,A,RDP uses TCP port 3389.,RDP uses TCP port 3389.,22 is SSH.,23 is Telnet.,445 is SMB.,RDP; Remote desktop; Ports
+A firewall blocks port 25. What stops working?,Sending email,Receiving email,Web browsing,Remote desktop,A,Blocking port 25 prevents SMTP email sending.,Blocking port 25 prevents SMTP email sending.,POP3 (110) retrieves email.,HTTP uses port 80.,RDP uses 3389.,Scenario; SMTP; Firewall
+A firewall blocks port 53. What stops working?,DNS resolution,Email sending,Remote desktop,Web browsing,A,Blocking port 53 breaks DNS resolution.,Blocking port 53 breaks DNS resolution.,SMTP uses 25.,RDP uses 3389.,HTTP uses 80.,Scenario; DNS; Firewall
+"If port 3389 is blocked, what service is unavailable?",Remote desktop,Secure shell,File sharing,Email retrieval,A,Port 3389 is for RDP remote desktop access.,Port 3389 is for RDP remote desktop access.,SSH uses 22.,SMB uses 445.,POP3 uses 110.,Scenario; RDP; Firewall
